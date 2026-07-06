@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notch - Kids' Growth Chart</title>
+<style>
+  :root {
+    --backdrop: #EAF4FA;
+    --sky: #6099BF;
+    --sky-deep: #387AA2;
+    --ink: #28362B;
+    --ink-faded: rgba(40,54,43,0.6);
+    --grass: #69A952;
+    --pencil: #C98C53;
+    --surface: #FFFFFF;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--backdrop);
+    color: var(--ink);
+  }
+  .hero {
+    min-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .doorframe {
+    width: 60px;
+    height: 160px;
+    background: linear-gradient(90deg, #AC7645, #C98C53);
+    border-radius: 8px;
+    margin-bottom: 32px;
+    position: relative;
+  }
+  .notch-mark {
+    position: absolute;
+    left: 60px;
+    width: 46px;
+    height: 4px;
+    background: #28362B;
+    animation: rise 3s ease-in-out infinite;
+  }
+  .notch-mark.n1 { bottom: 20px; animation-delay: 0s; }
+  .notch-mark.n2 { bottom: 70px; animation-delay: 0.5s; }
+  .notch-mark.n3 { bottom: 120px; animation-delay: 1s; }
+  @keyframes rise {
+    0%, 100% { opacity: 0.3; transform: translateX(-6px); }
+    50% { opacity: 1; transform: translateX(0); }
+  }
+  h1 { font-size: 2.6rem; margin: 0 0 12px; }
+  .accent { color: var(--sky-deep); }
+  p.subtitle {
+    font-size: 1.15rem;
+    color: var(--ink-faded);
+    max-width: 480px;
+    margin: 0 0 28px;
+  }
+  .cta {
+    display: inline-block;
+    background: var(--sky-deep);
+    color: white;
+    padding: 14px 32px;
+    border-radius: 100px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    box-shadow: 0 8px 24px rgba(56,122,162,0.35);
+  }
+  .section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 24px;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: var(--surface);
+    border-radius: 20px;
+    padding: 28px 24px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  }
+  .card h3 { margin-top: 0; color: var(--sky-deep); }
+  .card p { color: var(--ink-faded); line-height: 1.5; }
+  footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--ink-faded);
+    font-size: 0.9rem;
+  }
+  footer a { color: var(--sky-deep); text-decoration: none; margin: 0 8px; }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="doorframe">
+      <div class="notch-mark n1"></div>
+      <div class="notch-mark n2"></div>
+      <div class="notch-mark n3"></div>
+    </div>
+    <h1>The doorframe ritual,<br><span class="accent">now digital.</span></h1>
+    <p class="subtitle">Notch keeps every doorframe photo and height measurement in one growing timeline, so you never lose track of how tall they've gotten.</p>
+    <a class="cta" href="https://apps.apple.com/app/notch-growth-chart">Get Notch</a>
+  </div>
+
+  <div class="section">
+    <div class="cards">
+      <div class="card">
+        <h3>Photo + number</h3>
+        <p>Attach a real doorframe photo to every measurement, alongside the exact height.</p>
+      </div>
+      <div class="card">
+        <h3>A literal doorframe</h3>
+        <p>Your child's whole growth history renders as pencil-notch marks climbing a wood doorframe post.</p>
+      </div>
+      <div class="card">
+        <h3>Growth since last notch</h3>
+        <p>Notch automatically shows how many inches they've grown since the previous measurement.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Notch &mdash; a kids' growth chart with real doorframe photos.</p>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+    <a href="support.html">Support</a>
+  </footer>
+</body>
+</html>
